@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Little Genius Kids",
+    "slug": "little-genius-kids",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "littlegeniuskids",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.littlegenius.kids" },
+    "android": { "package": "com.littlegenius.kids", "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.CAMERA", "android.permission.ACCESS_FINE_LOCATION", "android.permission.READ_CONTACTS"] },
+    "plugins": ["expo-router", "expo-notifications"],
+    "experiments": { "typedRoutes": false }
+  }
+}
